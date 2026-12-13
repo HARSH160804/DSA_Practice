@@ -1,26 +1,27 @@
 class Solution {
     public int removeDuplicates(int[] nums) {
+        int slow=0;
+        int fast=1;
+        int c=1;
 
-        int low= 0;
-        int high=1;
-        int k=1;
-
-        while(high<nums.length)
+        while(fast<nums.length)
         {
-            while(high<nums.length &&nums[high] == nums[low])
+            if(nums[slow]==nums[fast])
             {
-                high++;
-            }
+                fast++;
 
-            if(high<nums.length){
-            nums[low+1]=nums[high];
-            low++;
-            high++;
-            k++;
             }
-
+            else
+            {
+                int temp= nums[slow+1];
+                nums[slow+1] = nums[fast];
+                nums[fast]=temp;
+                slow++;
+                fast++;
+                c++;
+            }
         }
 
-        return k;
+        return c;
     }
 }
