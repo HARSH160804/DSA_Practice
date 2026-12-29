@@ -1,26 +1,28 @@
-
 class Solution {
     public int findDuplicate(int[] nums) {
+        
+        int low=nums[0];
+        int high=nums[0];
 
-        // Phase 1: Detect cycle
-        int slow = nums[0];
-        int fast = nums[0];
-
-        do {
-            slow = nums[slow];
-            fast = nums[nums[fast]];
-
-        } while(slow != fast);
-
-        // Phase 2: Find cycle entry
-        slow = nums[0];
-
-        while(slow != fast)
+        while(true)
         {
-            slow = nums[slow];
-            fast = nums[fast];
+            low=nums[low];
+            high=nums[nums[high]];
+
+            if(low==high)
+            {
+                break;
+            }
         }
 
-        return slow;
+        low=nums[0];
+        while(high!=low)
+        {
+            low=nums[low];
+            high=nums[high];
+        }
+        
+        return low;
+
     }
 }
