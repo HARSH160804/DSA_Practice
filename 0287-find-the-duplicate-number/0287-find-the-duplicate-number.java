@@ -1,21 +1,26 @@
+
 class Solution {
     public int findDuplicate(int[] nums) {
 
-        HashSet<Integer> set = new HashSet<>();
-        int high=0;
+        // Phase 1: Detect cycle
+        int slow = nums[0];
+        int fast = nums[0];
 
-        while(high<nums.length)
+        do {
+            slow = nums[slow];
+            fast = nums[nums[fast]];
+
+        } while(slow != fast);
+
+        // Phase 2: Find cycle entry
+        slow = nums[0];
+
+        while(slow != fast)
         {
-            if(set.contains(nums[high]))
-            {
-                return nums[high];
-            }
-            set.add(nums[high]);
-            high++;
-
-        
+            slow = nums[slow];
+            fast = nums[fast];
         }
-        return 0;
-        
+
+        return slow;
     }
 }
