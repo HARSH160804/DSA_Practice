@@ -11,6 +11,7 @@ A collection of LeetCode questions
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/HARSH160804/DSA_Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HARSH160804/DSA_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/HARSH160804/DSA_Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/HARSH160804/DSA_Practice/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/HARSH160804/DSA_Practice/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/HARSH160804/DSA_Practice/tree/master/0977-squares-of-a-sorted-array) |
@@ -26,12 +27,14 @@ A collection of LeetCode questions
 | [0142-linked-list-cycle-ii](https://github.com/HARSH160804/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HARSH160804/DSA_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0202-happy-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/HARSH160804/DSA_Practice/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HARSH160804/DSA_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/HARSH160804/DSA_Practice/tree/master/0209-minimum-size-subarray-sum) |
+| [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 | [0713-subarray-product-less-than-k](https://github.com/HARSH160804/DSA_Practice/tree/master/0713-subarray-product-less-than-k) |
 ## Database
 |  |
@@ -138,8 +141,17 @@ A collection of LeetCode questions
 | [0141-linked-list-cycle](https://github.com/HARSH160804/DSA_Practice/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/HARSH160804/DSA_Practice/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0202-happy-number) |
+| [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 ## Math
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0202-happy-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
