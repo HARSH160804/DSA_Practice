@@ -1,4 +1,5 @@
-select p.product_name,s.year,s.price
-from sales s
-join Product p
-on s.product_id=p.product_id
+select product_name, year, price
+from product a
+join sales b
+on a.product_id=b.product_id
+
