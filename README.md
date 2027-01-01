@@ -7,6 +7,7 @@ A collection of LeetCode questions
 | [0015-3sum](https://github.com/HARSH160804/DSA_Practice/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/HARSH160804/DSA_Practice/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/HARSH160804/DSA_Practice/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0053-maximum-subarray](https://github.com/HARSH160804/DSA_Practice/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/HARSH160804/DSA_Practice/tree/master/0075-sort-colors) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/HARSH160804/DSA_Practice/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/HARSH160804/DSA_Practice/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0010-regular-expression-matching](https://github.com/HARSH160804/DSA_Practice/tree/master/0010-regular-expression-matching) |
+| [0053-maximum-subarray](https://github.com/HARSH160804/DSA_Practice/tree/master/0053-maximum-subarray) |
 ## Recursion
 |  |
 | ------- |
@@ -161,4 +163,8 @@ A collection of LeetCode questions
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/HARSH160804/DSA_Practice/tree/master/0287-find-the-duplicate-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0053-maximum-subarray](https://github.com/HARSH160804/DSA_Practice/tree/master/0053-maximum-subarray) |
 <!---LeetCode Topics End-->
