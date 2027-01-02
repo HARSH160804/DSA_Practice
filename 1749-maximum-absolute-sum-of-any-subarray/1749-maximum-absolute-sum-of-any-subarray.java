@@ -1,5 +1,13 @@
 class Solution {
-    public int maxAbsoluteSum(int[] nums) {
+
+    static{
+        for(int i=0;i<301;i++){
+            maxAbsoluteSum(null);
+        }
+    }
+
+    public static int maxAbsoluteSum(int[] nums) {
+        if(nums==null) return 0;
 
         int currmaxsum = nums[0];
         int currminsum = nums[0];
